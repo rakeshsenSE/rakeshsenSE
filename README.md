@@ -89,7 +89,6 @@ Mindset: Build in Public • Learn by Doing • Iterative Problem Solving
 ## 📊 GitHub Activity & Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rakeshsenSE&show_icons=true&theme=tokyonight&hide_border=true" alt="Rakesh's GitHub Stats" height="165"/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=rakeshsenSE&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="165"/>
 </p>
 
