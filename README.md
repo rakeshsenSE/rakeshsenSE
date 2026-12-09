@@ -93,9 +93,7 @@ Mindset: Build in Public • Learn by Doing • Iterative Problem Solving
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=rakeshsenSE&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="165"/>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rakeshsenSE&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="150"/>
-</p>
+
 
 > **Note:** Third-party GitHub stat cards occasionally load slowly or experience rate limits—if an image ever fails to render, refreshing the page usually fixes it.
 
